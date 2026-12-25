@@ -1,0 +1,248 @@
+import type { ServiceCategory, ServiceItem } from '@/types/content';
+
+import { l } from './helpers';
+
+export const serviceCategories: ServiceCategory[] = ['comfort', 'dining', 'leisure', 'practical'];
+
+export const services: ServiceItem[] = [
+  {
+    id: 'srv-wifi',
+    category: 'comfort',
+    icon: 'wifi-outline',
+    cost: 'free',
+    image: 'lobbySeaLounge',
+    title: l('Wi-Fi haut débit', 'High-speed Wi-Fi', 'Wi-Fi ad alta velocità'),
+    summary: l(
+      'Connexion gratuite et illimitée dans tout l’hôtel.',
+      'Complimentary unlimited connection across the hotel.',
+      'Connessione gratuita e illimitata in tutto l’hotel.',
+    ),
+    description: l(
+      'Restez connecté sans compter : le Wi-Fi haut débit est offert dans les 251 chambres, les restaurants, les salons et autour des piscines.',
+      'Stay connected without thinking about it: high-speed Wi-Fi is complimentary in all 251 rooms, the restaurants, the lounges and around the pools.',
+      'Restate connessi senza pensieri: il Wi-Fi ad alta velocità è gratuito nelle 251 camere, nei ristoranti, nelle lounge e attorno alle piscine.',
+    ),
+    details: [
+      l('Couverture : chambres, restaurants, bars, piscines et jardins', 'Coverage: rooms, restaurants, bars, pools and gardens', 'Copertura: camere, ristoranti, bar, piscine e giardini'),
+      l('Idéal pour visios et streaming', 'Great for video calls and streaming', 'Ideale per videochiamate e streaming'),
+      l('Assistance à la réception en cas de difficulté', 'Reception can help if you have any trouble', 'Assistenza alla reception in caso di difficoltà'),
+    ],
+    howTo: l(
+      'Choisissez le réseau « Kelibia Beach » puis demandez le code d’accès à la réception ou à votre arrivée.',
+      'Pick the “Kelibia Beach” network, then ask reception for the access code or find it in your welcome letter.',
+      'Scegliete la rete “Kelibia Beach” e chiedete il codice di accesso alla reception o trovatelo nella lettera di benvenuto.',
+    ),
+    cta: l('Voir les instructions', 'View connection tips', 'Vedi le istruzioni'),
+    contact: 'none',
+  },
+  {
+    id: 'srv-concierge',
+    category: 'comfort',
+    icon: 'headset-outline',
+    cost: 'free',
+    image: 'lobbyFrontDesk',
+    title: l('Concierge 24h/24', '24/7 concierge', 'Concierge 24 ore su 24'),
+    summary: l(
+      'Un interlocuteur dédié à la réception, jour et nuit.',
+      'A dedicated point of contact at reception, day and night.',
+      'Un referente dedicato alla reception, giorno e notte.',
+    ),
+    description: l(
+      'Réservations de restaurants, taxis, excursions, attentions particulières : l’équipe de la réception veille sur votre séjour à toute heure.',
+      'Restaurant bookings, taxis, excursions, special touches: the reception team looks after your stay at any hour.',
+      'Prenotazioni di ristoranti, taxi, escursioni, attenzioni speciali: il team della reception si prende cura del vostro soggiorno a ogni ora.',
+    ),
+    details: [
+      l('Disponible 24h/24, 7j/7', 'Available 24 hours a day, 7 days a week', 'Disponibile 24 ore su 24, 7 giorni su 7'),
+      l('Réservations de restaurants, spa, sports et excursions', 'Bookings for restaurants, spa, sports and excursions', 'Prenotazioni per ristoranti, spa, sport ed escursioni'),
+      l('Taxis, réveil, informations pratiques', 'Taxis, wake-up calls, practical information', 'Taxi, sveglia, informazioni pratiche'),
+    ],
+    howTo: l(
+      'Appelez la réception depuis votre chambre ou écrivez-nous sur WhatsApp : nous répondons en quelques minutes.',
+      'Call reception from your room or message us on WhatsApp: we reply within minutes.',
+      'Chiamate la reception dalla camera o scriveteci su WhatsApp: rispondiamo in pochi minuti.',
+    ),
+    cta: l('Contacter la conciergerie', 'Contact the concierge', 'Contatta la concierge'),
+    contact: 'whatsapp',
+  },
+  {
+    id: 'srv-room-service',
+    category: 'dining',
+    icon: 'cafe-outline',
+    cost: 'paid',
+    image: 'mezze',
+    title: l('Room service', 'Room service', 'Servizio in camera'),
+    summary: l(
+      'Petits plats, boissons et douceurs servis dans votre chambre.',
+      'Light bites, drinks and sweets brought to your room.',
+      'Piatti leggeri, bevande e dolci serviti direttamente in camera.',
+    ),
+    description: l(
+      'Envie d’un dîner tranquille sur votre terrasse ou d’une pause fraîcheur au retour de la plage ? Le room service apporte à votre porte une sélection de plats méditerranéens, snacks et boissons.',
+      'Fancy a quiet dinner on your terrace or something cool after the beach? Room service brings a selection of Mediterranean dishes, snacks and drinks to your door.',
+      'Voglia di una cena tranquilla in terrazza o di una pausa fresca al rientro dalla spiaggia? Il servizio in camera porta alla vostra porta una selezione di piatti mediterranei, snack e bevande.',
+    ),
+    details: [
+      l('Service de 07:00 à 23:00 (horaires de démonstration)', 'Service from 07:00 to 23:00 (demo hours)', 'Servizio dalle 07:00 alle 23:00 (orari dimostrativi)'),
+      l('Frais de service : 8 DT par commande (tarif de démonstration)', 'Service charge: TND 8 per order (demo rate)', 'Costo di servizio: 8 TND per ordine (tariffa dimostrativa)'),
+      l('Carte méditerranéenne, snacks, desserts et boissons', 'Mediterranean menu, snacks, desserts and drinks', 'Menu mediterraneo, snack, dessert e bevande'),
+    ],
+    howTo: l(
+      'Composez le numéro de la réception depuis votre chambre, indiquez votre numéro de chambre et votre commande.',
+      'Dial reception from your room and tell us your room number and order.',
+      'Chiamate la reception dalla camera e indicate il numero della camera e l’ordine.',
+    ),
+    cta: l('Commander au room service', 'Order room service', 'Ordina il servizio in camera'),
+    contact: 'reception',
+  },
+  {
+    id: 'srv-parking',
+    category: 'practical',
+    icon: 'car-outline',
+    cost: 'free',
+    image: 'poolHotel',
+    title: l('Parking gratuit', 'Complimentary parking', 'Parcheggio gratuito'),
+    summary: l(
+      'Stationnement libre et non gardé sur place, pour tous les résidents.',
+      'Free unguarded on-site parking for all guests.',
+      'Parcheggio gratuito e non custodito in loco, per tutti gli ospiti.',
+    ),
+    description: l(
+      'Garez votre véhicule sans frais dans l’enceinte de l’hôtel pendant toute la durée de votre séjour. Le parking n’est pas gardé ; nous vous conseillons de ne rien laisser de visible à l’intérieur.',
+      'Park on site at no charge for the whole length of your stay. The car park is not attended; we recommend leaving nothing visible inside your vehicle.',
+      'Parcheggiate gratuitamente all’interno dell’hotel per tutta la durata del soggiorno. Il parcheggio non è custodito: vi consigliamo di non lasciare oggetti in vista.',
+    ),
+    details: [
+      l('Gratuit pour les clients de l’hôtel', 'Free for hotel guests', 'Gratuito per gli ospiti dell’hotel'),
+      l('Non gardé — aucune réservation nécessaire', 'Unattended — no reservation needed', 'Non custodito — nessuna prenotazione necessaria'),
+      l('Accès direct à la réception', 'Direct access to reception', 'Accesso diretto alla reception'),
+    ],
+    howTo: l(
+      'Présentez-vous à l’entrée principale : l’équipe de sécurité vous indiquera les places disponibles.',
+      'Pull up to the main entrance: the security team will point you to the available spaces.',
+      'Presentatevi all’ingresso principale: il team di sicurezza vi indicherà i posti disponibili.',
+    ),
+    cta: l('Voir l’accès', 'View access details', 'Vedi l’accesso'),
+    contact: 'none',
+  },
+  {
+    id: 'srv-excursions',
+    category: 'leisure',
+    icon: 'compass-outline',
+    cost: 'paid',
+    image: 'camels',
+    title: l('Excursions organisées', 'Organised excursions', 'Escursioni organizzate'),
+    summary: l(
+      'Fort de Kelibia, Kerkouane, dromadaires et souks colorés.',
+      'Kelibia Fort, Kerkouane, camels and colourful souks.',
+      'Forte di Kelibia, Kerkouane, dromedari e souk colorati.',
+    ),
+    description: l(
+      'Découvrez le Cap Bon accompagné de guides locaux : citadelle byzantine, cité punique classée UNESCO, balades en dromadaire et marchés pleins de couleurs.',
+      'Discover Cap Bon with local guides: a Byzantine citadel, a UNESCO-listed Punic city, camel rides and markets bursting with colour.',
+      'Scoprite il Cap Bon con guide locali: cittadella bizantina, città punica patrimonio UNESCO, passeggiate in dromedario e mercati pieni di colori.',
+    ),
+    details: [
+      l('Fort de Kelibia · 8 min · demi-journée', 'Kelibia Fort · 8 min · half day', 'Forte di Kelibia · 8 min · mezza giornata'),
+      l('Kerkouane (UNESCO) · 15 km · demi-journée', 'Kerkouane (UNESCO) · 15 km · half day', 'Kerkouane (UNESCO) · 15 km · mezza giornata'),
+      l('Dromadaires & souks · fin d’après-midi', 'Camels & souks · late afternoon', 'Dromedari e souk · tardo pomeriggio'),
+    ],
+    howTo: l(
+      'Réservez la veille auprès de la réception ou de la conciergerie. Départ depuis le hall de l’hôtel.',
+      'Book the day before at reception or with the concierge. Departure from the hotel lobby.',
+      'Prenotate il giorno prima alla reception o alla concierge. Partenza dalla hall dell’hotel.',
+    ),
+    cta: l('Découvrir les excursions', 'Explore excursions', 'Scopri le escursioni'),
+    contact: 'reception',
+  },
+  {
+    id: 'srv-laundry',
+    category: 'practical',
+    icon: 'shirt-outline',
+    cost: 'paid',
+    image: 'roomsCorridor',
+    title: l('Blanchisserie', 'Laundry service', 'Lavanderia'),
+    summary: l(
+      'Vêtements rendus frais et pliés, le jour même ou en express.',
+      'Clothes returned fresh and folded, same day or express.',
+      'Capi restituiti freschi e piegati, in giornata o express.',
+    ),
+    description: l(
+      'Confiez votre linge à notre équipe : lavage, séchage et pliage, ou pressing pour vos tenues de soirée. Le service express permet de récupérer vos affaires en quelques heures.',
+      'Entrust your garments to our team: wash, dry and fold, or pressing for your evening outfits. Express service returns your items within a few hours.',
+      'Affidate i vostri capi al nostro team: lavaggio, asciugatura e piega, o stireria per gli abiti da sera. Il servizio express restituisce tutto in poche ore.',
+    ),
+    details: [
+      l('Collecte en chambre avant 10:00, retour le jour même', 'Pick-up before 10:00, returned the same day', 'Ritiro in camera entro le 10:00, riconsegna in giornata'),
+      l('Service express en 3 heures (supplément de démonstration)', 'Express service in 3 hours (demo supplement)', 'Servizio express in 3 ore (supplemento dimostrativo)'),
+      l('Tarifs à la pièce, liste disponible en chambre', 'Per-item pricing, list available in your room', 'Tariffa a capo, lista disponibile in camera'),
+    ],
+    howTo: l(
+      'Remplissez la fiche de blanchisserie et appelez la réception : nous venons chercher votre linge en chambre.',
+      'Fill in the laundry slip and call reception: we will collect your items from your room.',
+      'Compilate il modulo lavanderia e chiamate la reception: ritireremo i capi in camera.',
+    ),
+    cta: l('Demander une collecte', 'Request a pick-up', 'Richiedi il ritiro'),
+    contact: 'reception',
+  },
+  {
+    id: 'srv-souk',
+    category: 'leisure',
+    icon: 'bag-handle-outline',
+    cost: 'free',
+    image: 'spaCourtyard',
+    title: l('Souk privé', 'Private souk', 'Souk privato'),
+    summary: l(
+      'Artisanat, épices et souvenirs tunisiens au cœur de l’hôtel.',
+      'Tunisian crafts, spices and souvenirs at the heart of the hotel.',
+      'Artigianato, spezie e souvenir tunisini nel cuore dell’hotel.',
+    ),
+    description: l(
+      'Flânez dans notre souk privé : poteries de Nabeul, tissages, cuirs, huiles essentielles et épices du Cap Bon. Un instant de marché local sans quitter l’hôtel.',
+      'Wander through our private souk: Nabeul pottery, woven textiles, leather, essential oils and Cap Bon spices. A taste of the local market without leaving the hotel.',
+      'Passeggiate nel nostro souk privato: ceramiche di Nabeul, tessuti, cuoio, oli essenziali e spezie del Cap Bon. Un assaggio del mercato locale senza uscire dall’hotel.',
+    ),
+    details: [
+      l('Artisanat local sélectionné', 'Hand-picked local crafts', 'Artigianato locale selezionato'),
+      l('Épices, huiles essentielles & thés', 'Spices, essential oils & teas', 'Spezie, oli essenziali e tè'),
+      l('Ouvert tous les jours (horaires de démonstration : 09:00 – 20:00)', 'Open daily (demo hours: 09:00 – 20:00)', 'Aperto tutti i giorni (orari dimostrativi: 09:00 – 20:00)'),
+    ],
+    howTo: l(
+      'Situé dans le hall principal, à deux pas de la réception. Paiement en espèces ou par carte.',
+      'Located in the main lobby, steps from reception. Cash or card accepted.',
+      'Situato nella hall principale, a due passi dalla reception. Pagamento in contanti o con carta.',
+    ),
+    cta: l('Voir l’emplacement', 'See the location', 'Vedi la posizione'),
+    contact: 'none',
+  },
+  {
+    id: 'srv-photographer',
+    category: 'leisure',
+    icon: 'camera-outline',
+    cost: 'paid',
+    image: 'superiorTerrace',
+    title: l('Photographe', 'Photographer', 'Fotografo'),
+    summary: l(
+      'Séances couple, famille ou solo à l’heure dorée, sur la plage ou au jardin.',
+      'Couple, family or solo shoots at golden hour, on the beach or in the garden.',
+      'Servizi per coppie, famiglie o solisti nell’ora dorata, in spiaggia o in giardino.',
+    ),
+    description: l(
+      'Gardez un souvenir de votre séjour au Cap Bon : un photographe professionnel vous accompagne pendant 45 minutes, entre plage privée, palmiers et terrasses face à la mer.',
+      'Take home a memory of your stay in Cap Bon: a professional photographer joins you for 45 minutes among the private beach, palms and sea-view terraces.',
+      'Portate a casa un ricordo del vostro soggiorno nel Cap Bon: un fotografo professionista vi accompagna per 45 minuti tra spiaggia privata, palme e terrazze sul mare.',
+    ),
+    details: [
+      l('Séance de 45 minutes, retouchée (tarif de démonstration dès 180 DT)', '45-minute edited session (demo rate from TND 180)', 'Servizio di 45 minuti con ritocco (tariffa dimostrativa da 180 TND)'),
+      l('Galerie privée en ligne sous 48 h', 'Private online gallery within 48 hrs', 'Galleria privata online entro 48 ore'),
+      l('Idéal à l’heure dorée, en fin de journée', 'Best at golden hour, late in the day', 'Ideale nell’ora dorata, a fine giornata'),
+    ],
+    howTo: l(
+      'Réservez au moins 24 h à l’avance auprès de la réception : nous convenons ensemble du lieu et de l’horaire.',
+      'Book at least 24 hrs ahead at reception: we will agree on the spot and time together.',
+      'Prenotate con almeno 24 ore di anticipo alla reception: concorderemo insieme luogo e orario.',
+    ),
+    cta: l('Réserver une séance', 'Book a session', 'Prenota una sessione'),
+    contact: 'reception',
+  },
+];

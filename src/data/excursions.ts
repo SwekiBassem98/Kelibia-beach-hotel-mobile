@@ -1,0 +1,157 @@
+import type { ExploreItem } from '@/types/content';
+
+import { fromPrice, l, units } from './helpers';
+import { hm } from '@/lib/time';
+
+const demoNote = l(
+  'Excursions organisées payantes. Programme, durée et tarif de démonstration — réservation auprès de la réception.',
+  'Paid organised excursions. Demo programme, duration and price — book at reception.',
+  'Escursioni organizzate a pagamento. Programma, durata e prezzo dimostrativi — prenota alla reception.',
+);
+
+export const excursions: ExploreItem[] = [
+  {
+    id: 'exc-fort',
+    category: 'excursions',
+    icon: 'business-outline',
+    title: l('Fort de Kelibia', 'Kelibia Fort', 'Forte di Kelibia'),
+    eyebrow: l('Citadelle byzantine', 'Byzantine citadel', 'Cittadella bizantina'),
+    summary: l(
+      'Panorama à 360° sur le Cap Bon depuis la citadelle qui domine la ville.',
+      'A 360° panorama over Cap Bon from the citadel watching over the town.',
+      'Panorama a 360° sul Cap Bon dalla cittadella che domina la città.',
+    ),
+    description: l(
+      'Perché sur son promontoire, le fort de Kelibia veille sur la ville et la mer depuis l’époque byzantine. Une visite guidée suivie d’un temps libre dans la médina et autour du port.',
+      'Perched on its headland, Kelibia Fort has watched over the town and the sea since Byzantine times. A guided visit followed by free time in the medina and around the harbour.',
+      'Arroccato sul promontorio, il forte di Kelibia veglia sulla città e sul mare fin dall’epoca bizantina. Visita guidata seguita da tempo libero nella medina e attorno al porto.',
+    ),
+    image: 'terraceArches',
+    gallery: ['terraceArches', 'beachHero', 'terraceSea'],
+    price: fromPrice(45, units.person),
+    schedule: [{ start: hm(9, 30), end: hm(12, 30) }],
+    facts: [
+      { id: 'distance', icon: 'navigate-outline', label: l('Distance', 'Distance', 'Distanza'), value: l('8 min en navette', '8 min by shuttle', '8 min in navetta') },
+      { id: 'duration', icon: 'time-outline', label: l('Durée', 'Duration', 'Durata'), value: l('3 h avec guide', '3 hrs with guide', '3 ore con guida') },
+      { id: 'departure', icon: 'location-outline', label: l('Départ', 'Departure', 'Partenza'), value: l('Réception de l’hôtel', 'Hotel reception', 'Reception dell’hotel') },
+    ],
+    highlightsTitle: l('Au programme', 'On the programme', 'In programma'),
+    highlights: [
+      { id: 'citadel', icon: 'business-outline', title: l('Citadelle byzantine & panorama', 'Byzantine citadel & panorama', 'Cittadella bizantina e panorama') },
+      { id: 'medina', icon: 'map-outline', title: l('Médina de Kelibia', 'Kelibia medina', 'Medina di Kelibia') },
+      { id: 'harbour', icon: 'boat-outline', title: l('Escale au port de pêche', 'Stop at the fishing harbour', 'Sosta al porto peschereccio') },
+    ],
+    note: demoNote,
+    cta: l('Réserver l’excursion', 'Book the excursion', 'Prenota l’escursione'),
+    location: l('Kelibia · à 8 min', 'Kelibia · 8 min away', 'Kelibia · a 8 min'),
+    featured: true,
+  },
+  {
+    id: 'exc-kerkouane',
+    category: 'excursions',
+    icon: 'library-outline',
+    title: l('Kerkouane, cité punique', 'Kerkouane, Punic city', 'Kerkouane, città punica'),
+    eyebrow: l('Patrimoine UNESCO', 'UNESCO heritage', 'Patrimonio UNESCO'),
+    summary: l(
+      'La seule cité punique parvenue jusqu’à nous : ruines, maisons et musée face à la mer.',
+      'The only Punic city to reach us intact: ruins, houses and a museum facing the sea.',
+      'L’unica città punica giunta fino a noi: rovine, case e museo di fronte al mare.',
+    ),
+    description: l(
+      'À 15 km de l’hôtel, Kerkouane déroule ses maisons à impluvium, ses rues pavées et son musée. Une demi-journée hors du temps, entre histoire millénaire et lumière du littoral.',
+      'Fifteen kilometres from the hotel, Kerkouane unfolds its courtyard houses, paved streets and museum. Half a day out of time, between ancient history and coastal light.',
+      'A 15 km dall’hotel, Kerkouane svela le sue case con impluvio, le strade lastricate e il museo. Mezza giornata fuori dal tempo, tra storia millenaria e luce della costa.',
+    ),
+    image: 'beachBoardwalk',
+    gallery: ['beachBoardwalk', 'beachWide', 'palmGarden'],
+    price: fromPrice(60, units.person),
+    schedule: [{ start: hm(9), end: hm(13) }],
+    facts: [
+      { id: 'distance', icon: 'navigate-outline', label: l('Distance', 'Distance', 'Distanza'), value: l('15 km · 25 min', '15 km · 25 min', '15 km · 25 min') },
+      { id: 'duration', icon: 'time-outline', label: l('Durée', 'Duration', 'Durata'), value: l('Demi-journée', 'Half day', 'Mezza giornata') },
+      { id: 'departure', icon: 'location-outline', label: l('Départ', 'Departure', 'Partenza'), value: l('Réception de l’hôtel', 'Hotel reception', 'Reception dell’hotel') },
+    ],
+    highlightsTitle: l('Au programme', 'On the programme', 'In programma'),
+    highlights: [
+      { id: 'site', icon: 'library-outline', title: l('Site archéologique UNESCO', 'UNESCO archaeological site', 'Sito archeologico UNESCO') },
+      { id: 'museum', icon: 'business-outline', title: l('Musée de Kerkouane', 'Kerkouane museum', 'Museo di Kerkouane') },
+      { id: 'guide', icon: 'people-outline', title: l('Guide francophone & anglophone', 'English & French speaking guide', 'Guida in italiano e inglese') },
+    ],
+    note: demoNote,
+    cta: l('Réserver l’excursion', 'Book the excursion', 'Prenota l’escursione'),
+    location: l('Kerkouane · 15 km', 'Kerkouane · 15 km', 'Kerkouane · 15 km'),
+    featured: false,
+  },
+  {
+    id: 'exc-camels',
+    category: 'excursions',
+    icon: 'trail-sign-outline',
+    title: l('Dromadaires & souks colorés', 'Camels & colourful souks', 'Dromedari e souk colorati'),
+    eyebrow: l('Saveurs du Cap Bon', 'Flavours of Cap Bon', 'Sapori del Cap Bon'),
+    summary: l(
+      'Balade en dromadaire sur la plage, thé à la menthe et marché haut en couleur.',
+      'A camel ride along the beach, mint tea and a vividly colourful market.',
+      'Passeggiata in dromedario sulla spiaggia, tè alla menta e mercato pieno di colori.',
+    ),
+    description: l(
+      'Une immersion douce dans les traditions du Cap Bon : promenade en dromadaire au bord de l’eau, halte chez un producteur pour un thé à la menthe, puis flânerie dans un souk aux étals d’épices, de poteries et de tissus.',
+      'A gentle dive into Cap Bon traditions: a camel ride by the water, a stop with a local grower for mint tea, then a wander through a souk brimming with spices, pottery and fabrics.',
+      'Un’immersione dolce nelle tradizioni del Cap Bon: passeggiata in dromedario sull’acqua, sosta da un produttore per un tè alla menta e poi passeggiata in un souk di spezie, ceramiche e tessuti.',
+    ),
+    image: 'camels',
+    gallery: ['camels', 'beachWide', 'palmGarden'],
+    price: fromPrice(35, units.person),
+    schedule: [{ start: hm(15), end: hm(18) }],
+    facts: [
+      { id: 'duration', icon: 'time-outline', label: l('Durée', 'Duration', 'Durata'), value: l('2 h 30 avec accompagnateur', '2 hrs 30 with host', '2 ore 30 con accompagnatore') },
+      { id: 'family', icon: 'people-outline', label: l('Public', 'Who', 'Per chi'), value: l('Familles & enfants bienvenus', 'Families & children welcome', 'Famiglie e bambini benvenuti') },
+      { id: 'departure', icon: 'location-outline', label: l('Départ', 'Departure', 'Partenza'), value: l('Réception de l’hôtel', 'Hotel reception', 'Reception dell’hotel') },
+    ],
+    highlightsTitle: l('L’expérience', 'The experience', 'L’esperienza'),
+    highlights: [
+      { id: 'ride', icon: 'trail-sign-outline', title: l('Balade en dromadaire sur la plage', 'Camel ride along the beach', 'Passeggiata in dromedario sulla spiaggia') },
+      { id: 'tea', icon: 'cafe-outline', title: l('Thé à la menthe & pâtisseries', 'Mint tea & pastries', 'Tè alla menta e dolcetti') },
+      { id: 'souk', icon: 'bag-handle-outline', title: l('Souk : épices, poteries, tissages', 'Souk: spices, pottery, weavings', 'Souk: spezie, ceramiche, tessuti') },
+    ],
+    note: demoNote,
+    cta: l('Réserver l’excursion', 'Book the excursion', 'Prenota l’escursione'),
+    location: l('Plage de La Monsourah', 'La Monsourah beach', 'Spiaggia di La Monsourah'),
+    featured: true,
+  },
+  {
+    id: 'exc-monsourah',
+    category: 'excursions',
+    icon: 'umbrella-outline',
+    title: l('Plages secrètes du Cap Bon', 'Secret beaches of Cap Bon', 'Spiagge segrete del Cap Bon'),
+    eyebrow: l('Snorkeling & farniente', 'Snorkelling & slow afternoons', 'Snorkeling e dolce far niente'),
+    summary: l(
+      'Petit Paris, promontoire de La Monsourah et criques turquoise à explorer.',
+      'Petit Paris, the La Monsourah headland and turquoise coves to explore.',
+      'Petit Paris, il promontorio di La Monsourah e calette turchesi da esplorare.',
+    ),
+    description: l(
+      'Nous quittons l’hôtel pour une matinée en petit groupe à la découverte des plages qui font la réputation du Cap Bon : sable blanc, eau peu profonde et criques abritées. Masques et tubas fournis.',
+      'We leave the hotel for a small-group morning discovering the beaches that made Cap Bon famous: white sand, shallow water and sheltered coves. Masks and snorkels provided.',
+      'Partiamo dall’hotel per una mattinata in piccolo gruppo alla scoperta delle spiagge che hanno reso famoso il Cap Bon: sabbia bianca, acqua bassa e calette riparate. Maschere e boccagli inclusi.',
+    ),
+    image: 'beachWide',
+    gallery: ['beachWide', 'beachHero', 'beachBoardwalk'],
+    price: fromPrice(30, units.person),
+    schedule: [{ start: hm(9), end: hm(13) }],
+    facts: [
+      { id: 'group', icon: 'people-outline', label: l('Groupe', 'Group', 'Gruppo'), value: l('8 personnes maximum', '8 guests maximum', 'Massimo 8 ospiti') },
+      { id: 'gear', icon: 'glasses-outline', label: l('Inclus', 'Included', 'Incluso'), value: l('Masques, tubas & eau fraîche', 'Masks, snorkels & cold water', 'Maschere, boccagli e acqua fresca') },
+      { id: 'departure', icon: 'location-outline', label: l('Départ', 'Departure', 'Partenza'), value: l('Réception de l’hôtel', 'Hotel reception', 'Reception dell’hotel') },
+    ],
+    highlightsTitle: l('Les étapes', 'The stops', 'Le tappe'),
+    highlights: [
+      { id: 'petitparis', icon: 'umbrella-outline', title: l('Plage du Petit Paris', 'Petit Paris beach', 'Spiaggia di Petit Paris') },
+      { id: 'promontory', icon: 'trail-sign-outline', title: l('Promontoire de La Monsourah', 'La Monsourah headland', 'Promontorio di La Monsourah') },
+      { id: 'snorkel', icon: 'water-outline', title: l('Baignade & snorkeling', 'Swim & snorkel stop', 'Bagno e snorkeling') },
+    ],
+    note: demoNote,
+    cta: l('Réserver la matinée', 'Book the morning', 'Prenota la mattinata'),
+    location: l('La Monsourah · Petit Paris', 'La Monsourah · Petit Paris', 'La Monsourah · Petit Paris'),
+    featured: false,
+  },
+];

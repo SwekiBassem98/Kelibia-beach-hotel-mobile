@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Kelibia Beach",
+    "slug": "kelibia-beach",
+    "version": "1.1.1",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "kelibiabeach",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kelibiabeach.guest"
+    },
+    "android": {
+      "package": "com.kelibiabeach.guest",
+      "predictiveBackGestureEnabled": false,
+      "versionCode": 3,
+      "adaptiveIcon": {
+        "backgroundColor": "#0B2545",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#06162B",
+          "image": "./assets/images/logo-white.png",
+          "imageWidth": 190,
+          "resizeMode": "contain"
+        }
+      ],
+      "expo-localization"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
